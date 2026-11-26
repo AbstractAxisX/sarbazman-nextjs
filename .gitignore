@@ -1,0 +1,8 @@
+node_modules
+.next
+out
+.env*.local
+data/db.json
+public/uploads/banners/*
+public/uploads/chat/*
+!public/uploads/defaults/*
